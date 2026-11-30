@@ -9,6 +9,6 @@ disable-model-invocation: true
 1. Intent. State the intent of the work, and the domains and industries involved
 2. Survey. List the guardrails available in the working repositories, the user's agent config (`~/.claude`, `~/.codex`, `~/.gemini`, `~/.agents`) and this repository. A guardrail is any file that binds behaviour, e.g. `CLAUDE.md`, `AGENTS.md`, `GEMINI.md`, `SOUL.md`, principles, ideology, standards, protocols, `TAO`, `CONTRIBUTING.md`, `SECURITY.md`, `.cursorrules`, `.github/copilot-instructions.md`. Resolve symlinks and `@` imports. One entry per real file
 3. Choose. Keep the guardrails suitable to the intent, drop the rest. Show the mapping as a table: intent, guardrail, reason
-4. Guard. Read the chosen guardrails into context. Re-read them after compaction
-5. Delegate. If the work uses a subagent or another model, run steps 1–3 on its work before every call. Start its prompt with the contents of its guardrails and of this skill, so it guards its own calls and subagents the same way
+4. Delegate. Always delegate the work to a fresh subagent. Start its prompt with the full text of this skill and the guardrails selected in steps 1–3. Direct it to step 5.
+5. Further delegation. If the subagent delegates any part of its work, it must first complete steps 1–3 for that subtask, then use step 4 to hand it off. Otherwise, proceed to step 6.
 6. Work. Do the work, bound by the guardrails
