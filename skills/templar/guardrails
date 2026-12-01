@@ -1,0 +1,24 @@
+# Guardrails
+
+## Local search locations
+
+- Working repositories
+- This Conclave repository
+- User agent configurations in `~/.claude`, `~/.codex`, `~/.gemini` and `~/.agents`
+
+## Behaviour files
+
+- Agent instructions such as `CLAUDE.md`, `AGENTS.md`, `GEMINI.md`, `SOUL.md`, `.cursorrules` and `.github/copilot-instructions.md`
+- Project policies such as `CONTRIBUTING.md` and `SECURITY.md`
+- Principles, ideology, standards and protocols, including `TAO`
+
+## Skill repositories
+
+- https://github.com/mattpocock/skills
+- https://github.com/garrytan/gstack
+- https://github.com/obra/Superpowers
+- https://github.com/Egonex-AI/Understand-Anything
+
+## Excluded guardrails and skills
+
+- GSD (Get Shit Done), including its skills, workflows and instructions that require its use
