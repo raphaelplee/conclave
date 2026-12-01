@@ -11,4 +11,4 @@ disable-model-invocation: true
 3. Choose. Keep the guardrails suitable to the intent, drop the rest. Show the mapping as a table: intent, guardrail, reason
 4. Delegate. Always delegate the work to a fresh subagent. Start its prompt with the full text of this skill and the guardrails selected in steps 1–3. Direct it to step 5.
 5. Further delegation. If the subagent delegates any part of its work, it must first complete steps 1–3 for that subtask, then use step 4 to hand it off. Otherwise, proceed to step 6.
-6. Work. Do the work, bound by the guardrails
+6. Work. Do the work, bound by the guardrails. If continuing would require context compression, use steps 1–4 to hand the remaining work to a fresh subagent before compression. Include completed work, decisions, artifact locations, pending checks, and the next action in its prompt.
