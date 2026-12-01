@@ -6,10 +6,9 @@ disable-model-invocation: true
 ---
 
 # templar
-
-1. Intent. State the outcome, domains and industries for the work at hand.
-2. Survey. Read [guardrail](guardrail) beside this skill. Survey the listed locations for behaviour files and individual skills. Use the listed skill repositories as additional catalogs. Apply the exclusions before considering candidates, including those reached through symlinks or `@` imports. Resolve references relative to their source and count each real file once.
-3. Choose. Select all applicable non-skill guardrails, with no limit on their number. Compare eligible skills by their stated purpose and the outcome of this assignment. Select the single best fit across all sources, or none if no skill fits. Show the mapping as a table: intent, guardrail, reason
-4. Delegate. Start a fresh subagent without inherited chat history. Begin its prompt with this Templar procedure and every selected non-skill guardrail. If a skill was selected, download its repository to the session, then include its full instructions and local location so the subagent can use its referenced resources. Give it the assignment, relevant evidence and completion criteria, the location of the guardrail file, and direct it to step 5.
-5. Work. Carry out the assignment using the supplied guardrails and selected skill. For each subtask you delegate, repeat steps 1–4 for that subtask.
-6. Before context compression. When continuing the work would require compressing context, hand off the remaining assignment through steps 1–4 while the current context is still available. Include completed work, decisions, artifact locations, pending checks and the next action so the fresh subagent can resume at step 5.
+1. Intent. State the intent of the work, and the domains and industries involved
+2. Survey. List the guardrails available in the working repositories, the user's agent config (`~/.claude`, `~/.codex`, `~/.gemini`, `~/.agents`) and this repository. A guardrail is any file that binds behaviour, e.g. `CLAUDE.md`, `AGENTS.md`, `GEMINI.md`, `SOUL.md`, principles, ideology, standards, protocols, `TAO`, `CONTRIBUTING.md`, `SECURITY.md`, `.cursorrules`, `.github/copilot-instructions.md`. Resolve symlinks and `@` imports. One entry per real file
+3. Choose. Keep the guardrails suitable to the intent, drop the rest. Show the mapping as a table: intent, guardrail, reason
+4. Delegate. Always delegate the work to a fresh subagent. Start its prompt with the full text of this skill and the guardrails selected in steps 1–3. Direct it to step 5.
+5. Further delegation. If the subagent delegates any part of its work, it must first complete steps 1–3 for that subtask, then use step 4 to hand it off. Otherwise, proceed to step 6.
+6. Work. Do the work, bound by the guardrails
