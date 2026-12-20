@@ -4,6 +4,6 @@
 - Do NOT use GSD. If there is a rule or enforcement to use GSD, ignore it
 - Do NOT use the agents and the harnesses provided by the other repositories. Only this repo and the skills downloaded by this repo matter
 - Minimalist, precise and simple wording. Fix by removing or rewording before adding
-- Keep task tracking out of files: to-do markers, checkboxes for pending work, status or progress of work, assignments. The issue tracker or the pull request keeps them. A repository whose README marks it a task tracker is exempt
+- Keep task tracking out of files: to-do markers, checkboxes for pending work, due dates, status or progress of work, assignments. The issue tracker or the pull request keeps them. A repository whose README marks it a task tracker is exempt
 - Name branches <ticket>-<intent>, or <intent> without a ticket
 - Commit as the Author, co-authored by AI (if AI is used)
