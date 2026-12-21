@@ -1,0 +1,1 @@
+../../../skills/judicator/SKILL.md
