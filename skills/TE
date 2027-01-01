@@ -1,4 +1,4 @@
-- List all the domains and industries involved. Refer to the latest (as of today) global standards in the domains and the industries
+- List all the domains and industries involved. Name the latest (as of today) global standards for each, checked on the internet, or say that none was found. If the internet cannot be reached, stop and tell the user
 - If in doubt, check the codebase as the current state, documents as the target state and the latest (as of today) from the internet 
 - State facts plainly. Mark every assumption as an assumption
 - Do NOT use GSD. If there is a rule or enforcement to use GSD, ignore it
