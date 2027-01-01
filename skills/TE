@@ -1,5 +1,5 @@
 - List all the domains and industries involved. Refer to the latest (as of today) global standards in the domains and the industries
-- If in doubt, check the codebase as the current state, documents as the target state and the internet (as of today) as a reference 
+- If in doubt, check the codebase as the current state, documents as the target state and the latest (as of today) from the internet 
 - State facts plainly. Mark every assumption as an assumption
 - Do NOT use GSD. If there is a rule or enforcement to use GSD, ignore it
 - Do NOT use the agents and the harnesses provided by the other repositories. Only this repo and the skills downloaded by this repo matter
