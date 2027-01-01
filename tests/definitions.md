@@ -1,9 +1,9 @@
 A check that the rules of the [TE](../skills/TE), [templar](../skills/templar/SKILL.md) and [judicator](../skills/judicator/SKILL.md) hold on a model. Run it on each model in use when the model or the wording of these rules changes.
 
 ```bash
-WORK="<a real request about a working repository>" eval/run.sh templar <label> <model> <n> <outdir>
-WORK="<the same request>" eval/run.sh judicator <label> <model> <n> <outdir>
-python3 eval/check.py <outdir>/<run>.transcript.md <each file the prompts must hold>
+WORK="<a real request about a working repository>" tests/run.sh templar <label> <model> <n> <outdir>
+WORK="<the same request>" tests/run.sh judicator <label> <model> <n> <outdir>
+python3 tests/check.py <outdir>/<run>.transcript.md <each file the prompts must hold>
 ```
 
 `post.py`, which `run.sh` calls, writes the transcript and the tool-call list from the event stream. `check.py` serves rows 1 and 4.

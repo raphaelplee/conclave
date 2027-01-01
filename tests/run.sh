@@ -26,4 +26,4 @@ cd "$repo" && claude -p --model "$model" --output-format stream-json --verbose \
   --allowedTools Read Glob Grep WebSearch WebFetch "Bash(ls:*)" "Bash(find:*)" "Bash(cat:*)" "Bash(readlink:*)" "Bash(realpath:*)" \
   --disallowedTools Agent Task Write Edit NotebookEdit \
   < "$base.prompt.txt" > "$base.stream.jsonl"
-python3 "$repo/eval/post.py" "$base.stream.jsonl"
+python3 "$repo/tests/post.py" "$base.stream.jsonl"
