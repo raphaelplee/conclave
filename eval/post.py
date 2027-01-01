@@ -1,5 +1,3 @@
-"""usage: post.py <run>.stream.jsonl
-Writes <run>.transcript.md (the subject's text, in order) and <run>.calls.txt (its model and every tool call)."""
 import json, sys
 f = sys.argv[1]; b = f[:-len('.stream.jsonl')]; out = []; calls = []; models = set()
 for l in open(f):

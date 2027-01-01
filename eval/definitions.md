@@ -6,6 +6,8 @@ WORK="<the same request>" eval/run.sh judicator <label> <model> <n> <outdir>
 python3 eval/check.py <outdir>/<run>.transcript.md <each file the prompts must hold>
 ```
 
+`post.py`, which `run.sh` calls, writes the transcript and the tool-call list from the event stream. `check.py` serves rows 1 and 4.
+
 A run is one read-only session that cannot start subagents. Its files are named `<skill>-<label>-<model>-<n>`: `.prompt.txt`, `.stream.jsonl` (every event), `.transcript.md` (what it wrote) and `.calls.txt` (its model and every tool call). The request asks about current practice outside the repositories, so TE line 2 applies.
 
 - Templar run: steps 1–3, the prompt of step 4 written out, then the work.

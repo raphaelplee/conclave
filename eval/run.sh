@@ -1,6 +1,4 @@
 #!/bin/bash
-# usage: WORK="<request>" eval/run.sh <templar|judicator> <label> <model> <n> <outdir>
-# Starts one read-only test subject in the repository and saves its prompt and event stream.
 set -eu
 skill=$1; label=$2; model=$3; n=$4; out=$(mkdir -p "$5" && cd "$5" && pwd)
 repo=$(cd "$(dirname "$0")/.." && pwd)
